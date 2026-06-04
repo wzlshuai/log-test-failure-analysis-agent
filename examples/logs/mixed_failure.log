@@ -1,0 +1,8 @@
+2026/06/04 10:35:03 [error] upstream connection refused, 502 Bad Gateway
+2026-06-04 10:35:04,010 ERROR app: Traceback (most recent call last):
+  File "service.py", line 77, in get_profile
+    cache.get(user_id)
+redis.exceptions.ConnectionError: Redis connection refused
+FAILED tests/test_profile.py::test_get_profile - AssertionError
+E   assert 502 == 200
+

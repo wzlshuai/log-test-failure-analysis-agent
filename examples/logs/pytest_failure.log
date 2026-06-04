@@ -1,0 +1,6 @@
+FAILED tests/test_auth.py::test_login_success - AssertionError
+E   assert 500 == 200
+E    + where 500 = <Response [500]>.status_code
+
+tests/test_auth.py:18: AssertionError
+

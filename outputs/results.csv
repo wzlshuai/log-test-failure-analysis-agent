@@ -1,0 +1,5 @@
+issue_type,severity,confidence,evidence,likely_cause
+python_application_error,high,0.82,Python traceback or HTTP 500 error was detected.,The application raised an unhandled exception during request handling.
+nginx_upstream_failure,high,0.86,Nginx upstream failure or 502 response was detected.,The reverse proxy cannot reach the backend service or the backend crashed.
+redis_connectivity_issue,medium,0.78,Redis timeout or connection failure was detected.,The application cannot connect to Redis or Redis is responding too slowly.
+pytest_assertion_failure,medium,0.8,pytest assertion failure was detected.,The actual behavior differs from the expected test assertion.

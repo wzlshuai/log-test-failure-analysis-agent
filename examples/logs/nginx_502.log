@@ -1,0 +1,4 @@
+2026/06/04 10:20:03 [error] 1024#1024: *11 connect() failed (111: Connection refused) while connecting to upstream
+client: 127.0.0.1, server: localhost, request: "GET /api/tasks HTTP/1.1", upstream: "http://127.0.0.1:8000/api/tasks"
+HTTP/1.1 502 Bad Gateway
+

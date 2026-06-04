@@ -1,0 +1,7 @@
+2026-06-04 10:15:22,100 ERROR app: Exception on /api/login [POST]
+Traceback (most recent call last):
+  File "app.py", line 42, in login
+    user = user_service.authenticate(payload["username"], payload["password"])
+KeyError: 'password'
+127.0.0.1 - - [04/Jun/2026:10:15:22 +0800] "POST /api/login HTTP/1.1" 500 Internal Server Error
+
